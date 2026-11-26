@@ -1,0 +1,11 @@
+# generated outputs
+audio/
+videos/
+*.mp4
+*.wav
+__pycache__/
+*.pyc
+# Piper binaries and voices (large; download separately)
+*.onnx
+*.onnx.json
+piper/

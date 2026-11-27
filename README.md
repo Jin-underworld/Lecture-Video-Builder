@@ -151,12 +151,4 @@ skills/lecture-video/SKILL.md # Claude skill that drives the package
 .gitignore
 ```
 
-To publish it:
-
-```bash
-git init && git add . && git commit -m "lecture-video: animated, narrated explainer videos"
-git branch -M main
-git remote add origin https://github.com/<you>/lecture-video.git && git push -u origin main
-```
-
 Add a licence (for example MIT) before publishing if you want others to reuse it. Piper and its voices have their own licences, so check them before redistributing any voice files.
